@@ -9,7 +9,6 @@ namespace GameCraft {
 	}
 
 	void Application::Run() {
-		std::printf("GameCraft Engine");
 		while (true);
 	}
 }
