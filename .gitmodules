@@ -1,0 +1,3 @@
+[submodule "API/3rdparty/spdlog"]
+	path = API/3rdparty/spdlog
+	url = https://github.com/gabime/spdlog.git
