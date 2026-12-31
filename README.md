@@ -9,4 +9,4 @@ You can:
 - use the API in a project
 - (engine not built yet)
 ## Redistribution
-[Apache Liscense 2.0](./LICENSE) states you must say who made the project
+[Apache Liscense 2.0](./LICENSE#L90-L130) states you must say who made the project
